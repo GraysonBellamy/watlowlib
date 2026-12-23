@@ -1,4 +1,5 @@
 ---
+seo_title: "watlowlib: Python Driver for Watlow Temperature Controllers"
 description: Async-first Python driver for Watlow temperature controllers over RS-232 and EIA-485 — Standard Bus and Modbus RTU behind one typed Controller API.
 ---
 
